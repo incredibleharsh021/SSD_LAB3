@@ -1,0 +1,1 @@
+output{  "acknowledged" : true,  "insertedId" : ObjectId("68a7537aed9899810c89b03d"),  "help" : [object Function] }

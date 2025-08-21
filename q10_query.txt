@@ -1,0 +1,1 @@
+printjsononeline(db.sales.aggregate([{ $unwind: "$items" },{ $group: { _id:"$items.name", rev:{ $sum:{ $multiply:["$items.price","$items.quantity"] } } } },{ $project: { _id:0, name:"$_id", revenue:{ $toDouble:"$rev" } } },{ $sort: { revenue:-1, name:1 } },{ $limit:10 }]).toArray())

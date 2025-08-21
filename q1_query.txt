@@ -1,0 +1,1 @@
+printjsononeline(db.sales_work.insertOne({orderId: "LAB_2025204011",saleDate: 21-08-2025,items: [{ name: "PEN", tags: ["lab","custom"], price: 10.0, quantity: 1 }],storeLocation: "Training",customer: { email: "", age: 24, satisfaction: 4 },couponUsed: false,purchaseMethod: "Online"}))
